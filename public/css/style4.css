@@ -1,0 +1,14 @@
+h2{
+    justify-self: center;
+    font-size: 50px;
+    color: #ffe5ec;
+}
+
+.cadastro{
+    justify-self: center;
+    color: #c51843;
+}
+
+body{
+    background-color: #fb6f92 ;
+}

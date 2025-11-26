@@ -1,0 +1,16 @@
+h1{
+    font-family: sans-serif;
+    color: rgb(164, 82, 240);
+    text-align: center;
+    font-size: 50px;
+}
+
+form{
+    justify-self: center;   
+}
+
+body{
+    background-color: rgb(78, 16, 136);
+    height: 100%;
+    width: 100%;
+}
